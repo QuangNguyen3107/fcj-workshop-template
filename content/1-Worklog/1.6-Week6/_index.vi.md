@@ -1,58 +1,32 @@
----
+﻿---
 title: "Worklog Tuần 6"
 date: 2024-01-01
 weight: 1
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 6:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Hiểu sâu hơn về Amazon DynamoDB: index và stream.
+* Hiểu sâu hơn về cách tích hợp Amazon ElastiCache vào ứng dụng.
+* Hiểu content delivery với Amazon CloudFront.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc                                                                                       | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                     |
+| --- | ---------------------------------------------------------------------------------------------------- | ------------ | ---------------- | -------------------------------------- |
+| 2   | - Amazon DynamoDB (nâng cao): Global/Local Secondary Index, DynamoDB Streams                          | 08/06/2026   | 08/06/2026        | <https://000035.awsstudygroup.com/>    |
+| 3   | - **Thực hành:** truy vấn dữ liệu DynamoDB bằng secondary index                                       | 09/06/2026   | 09/06/2026        | <https://000035.awsstudygroup.com/>    |
+| 4   | - Amazon ElastiCache (nâng cao): cache-aside pattern, tích hợp ElastiCache vào ứng dụng                | 10/06/2026   | 10/06/2026        |                                         |
+| 5   | - Amazon CloudFront: distribution, origin, caching behavior                                           | 11/06/2026   | 11/06/2026        | <https://000024.awsstudygroup.com/>    |
+| 6   | - **Thực hành:** tạo CloudFront distribution với origin là S3                                         | 12/06/2026   | 12/06/2026        | <https://000024.awsstudygroup.com/>    |
 
 
 ### Kết quả đạt được tuần 6:
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
+* Hiểu sâu hơn về Amazon DynamoDB: Global/Local Secondary Index và DynamoDB Streams.
+* Truy vấn thành công dữ liệu DynamoDB bằng secondary index.
+* Hiểu sâu hơn về cache-aside pattern và cách tích hợp Amazon ElastiCache vào ứng dụng.
+* Hiểu content delivery với Amazon CloudFront: distribution, origin và caching behavior.
+* Tạo thành công CloudFront distribution phục vụ nội dung từ origin S3.
 * ...
-
-

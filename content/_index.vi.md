@@ -6,24 +6,22 @@ chapter: false
 ---
 
 # Báo cáo thực tập
-### Thông tin sinh viên:
-&emsp; **Họ và tên:** Nguyễn Văn A
+### Thông tin sinh viên:&emsp; **Full Name:** Nguyễn Thành Quang
 
-&emsp; **Số điện thoại:** 0989888999
+&emsp; **Phone Number:** 0986585532
 
-&emsp; **Email:** Anguyenvan@gmail.com
+&emsp; **Email:** quangnguyen31072004@gmail.com
 
-&emsp; **Trường:** Đại học Sư phạm Kỹ thuật TP.HCM
+&emsp; **University:** Đại Học Công Nghệ TP.HCM (HUTECH)
 
-&emsp; **Ngành:** Công nghệ thông tin
+&emsp; **Major:** Công Nghệ Thông tin
+&emsp; **Class:** 22DTHC4
 
-&emsp; **Lớp:** AWS082025
+&emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
-&emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Viet Nam
+&emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
-
-&emsp; **Thời gian thực tập:** Từ ngày 12/08/2025 đến ngày 12/11/2025
+&emsp; **Internship Duration:** From 05/05/2026 to 30/07/2026  
 
 ![Ảnh đại diện của bạn](/images/avatar.png)
 

@@ -1,59 +1,32 @@
----
+﻿---
 title: "Worklog Tuần 8"
 date: 2024-01-01
 weight: 1
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 8:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Hiểu serverless compute với AWS Lambda và điều phối workflow với AWS Step Functions.
+* Ôn lại Amazon S3 và Amazon DynamoDB trong bối cảnh kiến trúc serverless.
+* Hiểu messaging với Amazon SNS/SQS, AWS AI Services và xác thực người dùng với Amazon Cognito.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc                                                                                        | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                                                          |
+| --- | ------------------------------------------------------------------------------------------------- | ------------ | ---------------- | -------------------------------------------------------------------------- |
+| 2   | - AWS Lambda: function, trigger, event source                                                     | 22/06/2026   | 22/06/2026        | <https://000037.awsstudygroup.com/>                                        |
+| 3   | - Ôn lại Amazon S3 và Amazon DynamoDB với vai trò data source/trigger cho Lambda                  | 23/06/2026   | 23/06/2026        | <https://000024.awsstudygroup.com/> <br> <https://000035.awsstudygroup.com/> |
+| 4   | - AWS Step Functions: state machine để điều phối workflow Lambda                                  | 24/06/2026   | 24/06/2026        | <https://000047.awsstudygroup.com/>                                        |
+| 5   | - Tổng quan AWS AI Services <br> - Amazon SNS/SQS: mô hình pub/sub và hàng đợi                     | 25/06/2026   | 25/06/2026        | <https://000056.awsstudygroup.com/> <br> <https://000054.awsstudygroup.com/> |
+| 6   | - Amazon Cognito: user pool, identity pool, xác thực cho ứng dụng serverless                       | 26/06/2026   | 26/06/2026        | <https://000055.awsstudygroup.com/>                                        |
 
 
 ### Kết quả đạt được tuần 8:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
+* Hiểu serverless compute với AWS Lambda: function, trigger và event source.
+* Ôn lại cách Amazon S3 và Amazon DynamoDB tích hợp làm data source, trigger cho Lambda.
+* Hiểu cách điều phối workflow với AWS Step Functions bằng state machine.
+* Hiểu AWS AI Services và mô hình messaging với Amazon SNS/SQS.
+* Hiểu cách xác thực người dùng cho ứng dụng serverless với Amazon Cognito.
 * ...
-
-

@@ -1,59 +1,31 @@
----
+﻿---
 title: "Worklog Tuần 9"
 date: 2024-01-01
 weight: 1
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 9:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Xây dựng serverless API và backend qua workshop Book Store Series.
+* Hiểu cách phát triển frontend sử dụng serverless API.
+* Hiểu tự động hóa deployment với AWS Serverless Application Model (SAM).
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc                                                                                       | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                      |
+| --- | ---------------------------------------------------------------------------------------------------- | ------------ | ---------------- | -------------------------------------- |
+| 2   | - Serverless - Book Store Series: Building Serverless APIs and Backend (phần 1)                       | 29/06/2026   | 29/06/2026        | <https://000047.awsstudygroup.com/>    |
+| 3   | - Serverless - Book Store Series: Building Serverless APIs and Backend (phần 2 - thực hành)            | 30/06/2026   | 30/06/2026        | <https://000047.awsstudygroup.com/>    |
+| 4   | - Frontend Development for Serverless APIs: kết nối frontend với backend                              | 01/07/2026   | 01/07/2026        | <https://000055.awsstudygroup.com/>    |
+| 5   | - Deployment Automation with AWS SAM: template và SAM CLI                                             | 02/07/2026   | 02/07/2026        | <https://000080.awsstudygroup.com/>    |
+| 6   | - **Thực hành:** đóng gói và deploy ứng dụng Book Store bằng AWS SAM                                   | 03/07/2026   | 03/07/2026        | <https://000080.awsstudygroup.com/>    |
 
 
 ### Kết quả đạt được tuần 9:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
+* Xây dựng thành công serverless API và backend qua workshop Book Store Series.
+* Hiểu cách kết nối frontend web với serverless API.
+* Hiểu khái niệm tự động hóa deployment với AWS Serverless Application Model (SAM).
+* Đóng gói và deploy thành công ứng dụng Book Store bằng AWS SAM CLI.
 * ...
-
-

@@ -1,57 +1,35 @@
----
+﻿---
 title: "Week 1 Worklog"
 date: 2024-01-01
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 1 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập, làm quen với các thành viên First Cloud AI Journey (FCJ).
+* Tạo và cấu hình tài khoản AWS Free Tier, hoàn thành các bài lab thực hành đầu tiên.
+* Hiểu các nhóm dịch vụ AWS cốt lõi: quản lý chi phí (Budgets), quản lý truy cập (IAM), networking (VPC), compute (EC2) và DNS (Route 53).
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task                                                                                                                          | Start Date | Completion Date | Reference Material                                                              |
+| --- | ------------------------------------------------------------------------------------------------------------------------------ | ---------- | ---------------- | --------------------------------------------------------------------------------- |
+| 2   | - Read and take note of internship unit rules and regulations <br> - Get acquainted with FCJ members                          | 05/04/2026 | 05/04/2026        |                                                                                     |
+| 3   | - Create an AWS Free Tier account <br> - Complete 5 hands-on labs to earn extra AWS credit ($100)                             | 05/05/2026 | 05/05/2026        | <https://000001.awsstudygroup.com/vi/1-aws-free-tier-2025-revolution/>            |
+| 4   | - Managing Costs with AWS Budgets <br> - Access Management with AWS Identity and Access Management (IAM)                       | 05/06/2026 | 05/06/2026        | <https://000007.awsstudygroup.com/vi/> <br> <https://000002.awsstudygroup.com/vi/> |
+| 5   | - Networking Essentials with Amazon Virtual Private Cloud (VPC): subnets, route tables, internet/NAT gateways                  | 05/07/2026 | 05/07/2026        | <https://000003.awsstudygroup.com/vi/>                                            |
+| 6   | - Compute Essentials with Amazon Elastic Compute Cloud (EC2) <br> - Hybrid DNS Management with Amazon Route 53                 | 05/08/2026 | 05/08/2026        | <https://000004.awsstudygroup.com/vi/> <br> <https://000008.awsstudygroup.com/vi/> |
 
 
 ### Week 1 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
+* Understood the internship unit's rules and regulations, and got acquainted with FCJ members.
 * Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
+* Completed 5 hands-on labs and earned extra AWS credit.
+* Learned how to track and control spending with AWS Budgets.
+* Understood Access Management with AWS IAM: users, groups, roles, and policies.
+* Understood Networking Essentials with Amazon VPC: subnets, route tables, internet/NAT gateways.
+* Understood Compute Essentials with Amazon EC2: instance types, AMI, EBS.
+* Understood Hybrid DNS Management with Amazon Route 53.
 * ...
